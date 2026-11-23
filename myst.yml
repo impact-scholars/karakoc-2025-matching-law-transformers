@@ -1,0 +1,49 @@
+version: 1
+
+# Converted from Zenodo record 15462678 (https://zenodo.org/records/15462678).
+project:
+  id: isp-karakoc-2025-matching-law-transformers
+  title: "Investigating the Matching Law in Transformer-Based Reinforcement Learning Agents"
+  doi: 10.5281/zenodo.15462678
+  date: 2025-05-19
+  authors:
+  - name:
+      given: "Y"
+      family: "Karakoc"
+    affiliations:
+    - "Ludwig-Maximilians-Universität München"
+    # roles: from the CRediT sheet
+  - name:
+      given: "E."
+      family: "Sharifi"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "M.D."
+      family: "Gagana"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Z"
+      family: "Sarayloo"
+    affiliations:
+    - "Department of Computer and Electrical Engineering, University of Waterloo, Canada"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Matching Law"
+  - "Sequence Decision-Making"
+  - "Transformer"
+  github: https://github.com/impact-scholars/karakoc-2025-matching-law-transformers
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - file: "ISP2025-Matching_Law-Figure-Code.zip"
+    title: Code
+  options:
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
