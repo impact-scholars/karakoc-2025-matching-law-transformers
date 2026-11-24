@@ -9,7 +9,6 @@ project:
   date: 2025-05-19
   authors:
   - name: Yagmur Karakoc
-    corresponding: true
     affiliations:
     - Department of General and Experimental Psychology, Ludwig-Maximilians-Universität München, Germany
     roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
