@@ -1,33 +1,45 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15462678 (https://zenodo.org/records/15462678): manuscript PDF,
+# figure, public summary, CRediT sheet and code. The record links no seminar recording.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-karakoc-2025-matching-law-transformers
+  title: "Investigating the Matching Law in Transformer-Based Reinforcement Learning Agents"
+  doi: 10.5281/zenodo.15462678
+  date: 2025-05-19
+  authors:
+  - name: Yagmur Karakoc
+    affiliations:
+    - Department of General and Experimental Psychology, Ludwig-Maximilians-Universität München, Germany
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Emad Sharifi
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Gagana
+      family: M. D.
+      literal: Gagana M. D.
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Zahra Sarayloo
+    affiliations:
+    - Department of Computer and Electrical Engineering, University of Waterloo, Canada
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  keywords:
+  - Matching Law
+  - Reinforcement Learning
+  - Transformer
+  - Sequence Decision-Making
   github: https://github.com/impact-scholars/karakoc-2025-matching-law-transformers
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - file: ISP2025-Matching_Law-Figure-Code.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
     oaktree-sapling:
       edition: isp-micropublication-2024
