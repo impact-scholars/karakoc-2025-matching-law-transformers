@@ -9,6 +9,10 @@ acknowledgements: |
   This project builds upon the foundational work of Maria Kesa and Saqar Sabzali, who have come up with the idea of testing the Matching Law to RL and created the initial experiments that have inspired this project (Kesa, 2024). We would like to express our gratitude to our mentor, Zahra Sarayloo, for her invaluable guidance and support throughout this project. We also extend our appreciation to the Neuromatch team and the Impact Scholars Program for providing a collaborative and enriching research environment. Their mentorship and resources have been instrumental in shaping our work.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15462678>.
+:::
+
 # Introduction
 
 The Matching Law is a principle from behavioral psychology stating that organisms allocate their responses in proportion to the rewards they receive. Originally studied in pigeons by {cite:t}`herrnstein1961`, this law has been observed across species and contexts. A key question is whether reinforcement learning (RL) agents exhibit similar behavior.
